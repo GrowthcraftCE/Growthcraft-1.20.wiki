@@ -4,7 +4,7 @@ Growthcraft cellar features two varieties of crops that you will need to grow fo
 
 These crops require rope to be planted, to craft rope start with 1 lead and 8 string you can then use this rope to continue making more rope by adding string.
 
-Ropes can be placed in the world and attached to fences, growthcraft cellar crops will climb placed rope.
+Ropes can be placed in the world and attached to fences, grapes and hops will climb placed rope.
 
 ### Growing Grapes
 
@@ -40,7 +40,9 @@ Grain can be roasted at 8 levels in a roaster, to choose the roast level, right 
 
 ## Brew Kettle
 
-The brew kettle is used to create wort, a precursor to ales and lagers. Place the kettle above a heat source and shift right click to open the gui. The left tank is the input tank and the right tank is the output tank, the center item slot is for the ingredient item and the right slot is for byproducts. The left slot is for the brew kettle lid which is currently unused.
+The brew kettle is used to create wort, a precursor to ales and lagers. Place the kettle above a heat source and right-click to open the gui. The left tank is the input tank and the right tank is the output tank, the center item slot is for the ingredient item and the right slot is for byproducts. 
+
+Kettle has two modes, brewing and steaming. Steaming is for rice; to switch to steaming, put the lid on (shift-click from outside the gui or use a button in gui).
 
 To fill or empty the input tank, right click the top of the kettle with a bucket, right clicking the side of the kettle will interact with the output fluid tank.
 
@@ -59,7 +61,9 @@ To fill or empty the input tank, right click the top of the kettle with a bucket
 
 ## Culture Jar
 
-The culture jar can be use to grow more yeast from a starter. Place the culture jar over a heat source and shift right click to open the gui, you can place a starter yeast here, then fill the culture jar with a fluid bucket to grow more yeast.
+The culture jar can be use to grow more yeast from a starter. Place the culture jar near a heat source and right-click to open the gui, you can place a starter yeast here, then fill the culture jar with a fluid bucket to grow more yeast.
+
+While roaster and kettle require heat block right below them, culture jar is more permissive and will work fine with the heat block (stove, magma block, etc.) one or two blocks away. That for example allows you to hide the unsightly magma block an keep the jars on a table or slab.
 
 | Fluid | Starter Yeast |
 | ----- | ------------- |
@@ -72,6 +76,6 @@ The culture jar can be use to grow more yeast from a starter. Place the culture 
 
 The fermenting barrel is used to brew alcohol from a precursor and yeast. The barrel can be placed in the world and rotated with a crowbar.
 
-Shift right click the barrel to open the gui, yeast can be placed here. Right click the barrel with a bucket to put up to 4 buckets of fluid. Brewing alcohol requires a precusor and the correct type of yeast. Bayanus yeast is used for brewing wines, brewer's yeast is used for brewing ales, and lager yeast is used for brewing lagers.
+Right-click the barrel to open the gui, yeast can be placed here. Right click the barrel with a bucket to put up to 4 buckets of fluid. Brewing alcohol requires a precusor and the correct type of yeast. Bayanus yeast is used for brewing wines, brewer's yeast is used for brewing ales, and lager yeast is used for brewing lagers.
 
-Once the fluid and yeast are in the barrel it will start the fermenting process automatically, once fermented right click the barrel with an empty glass bottle to retreive the alcohol.
+Once the fluid and yeast are in the barrel it will start the fermenting process automatically, once fermented right click the barrel with an empty glass bottle to retrieve the alcohol.
