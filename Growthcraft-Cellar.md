@@ -63,7 +63,7 @@ To fill or empty the input tank, right click the top of the kettle with a bucket
 
 The culture jar can be use to grow more yeast from a starter. Place the culture jar near a heat source and right-click to open the gui, you can place a starter yeast here, then fill the culture jar with a fluid bucket to grow more yeast.
 
-While roaster and kettle require heat block right below them, culture jar is more permissive and will work fine with the heat block (stove, magma block, etc.) one or two blocks away. That for example allows you to hide the unsightly magma block an keep the jars on a table or slab.
+While roaster and kettle require heat block right below them, culture jar is more permissive and will work fine with the heat block (stove, magma block, etc.) one or two blocks away. That for example allows you to hide the unsightly magma block and keep the jars on a table or slab.
 
 | Fluid | Starter Yeast |
 | ----- | ------------- |
