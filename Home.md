@@ -1,1 +1,1 @@
-sadfsdf
+elcome to the Growthcraft-1.20 wiki!
