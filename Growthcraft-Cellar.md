@@ -34,9 +34,9 @@ The fruit press is used to press fruit into juice for fermenting. To use the pre
 
 ## Grain Rosting
 
-Ales and Lagers require grain to produce. Grain is created from wheat in a stonecutter.
+Ales and Lagers require grain to produce. Grain mixture is crafted from wheat or barley (if available); other crop types are allowed too (depending on configuration), but only to conserve some barley/wheat.
 
-Grain can be roasted at 8 levels in a roaster, to choose the roast level, right click the roaster with a wrench. To roast the grain, shift right click the roaster to open the gui and place the grain into the left slot. The roaster requires a heat source below it to function, fire and lava can be used for this.
+Grain can be roasted at 8 levels in a roaster, to choose the roast level, right click the roaster with a wrench. To roast the grain, right click the roaster to open the gui and place the grain into the left slot. The roaster requires a heat source below it to function, fire and magma can be used for this; also stoves from other mods.
 
 ## Brew Kettle
 
