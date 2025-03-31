@@ -5,6 +5,21 @@
 | 🟢 | Passed |
 | 🔴 | Failed |
 
+## Crafting Recipes (2x2)
+| Test Case | 
+| :--- |
+| - |
+
+## Crafting Recipes (3x3)
+| Test Case |
+| :--- |
+| - |
+
+## Stonecutting Recipes
+| Test Case | 
+| :--- |
+| - |
+
 ## Brew Kettle
 | Test Case | Lid | Heat | Fluid0 | Slot0 |
 | :--- | --- | --- | --- | --- |
@@ -15,6 +30,7 @@
 
 ## Roaster
 | Test Case | Heat Source | Roast Level | Slot0 | 
+| :--- | :--- | :--- | :--- |
 | ⚪ Steak (1) | Magma Block |  |  |
 | ⚪ Cooked Chicken (1) | Magma Block |  |  |
 | ⚪ Cooked Salmon (1) | Magma Block |  |  |
