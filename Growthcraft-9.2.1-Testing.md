@@ -72,7 +72,6 @@
 | 🟢 Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Stomach (1) |
 
 
-
 ## Fruit Press
 
 ## Fermenter
@@ -100,19 +99,19 @@
 | Test Case | Heat | Slot0 | Slot1 | Slot2 | Fluid0 | Fluid1 | Activator |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🟢 Cultured Milk (4b), Whey (1b) | Magma Block | Starter Culture | - | - | Milk (4b) | Rennet (1b) | Stick |
-| ⚪ Appenzeller Cheese Curds (1) | Magma Block | Salt | Purple Grapes (1) | Bayanus Yeast (1) | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
-| ⚪ Appenzeller Cheese Curds (1) | Magma Block | Salt | Red Grapes (1) | Bayanus Yeast (1) | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
-| ⚪ Appenzeller Cheese Curds (1) | Magma Block | Salt | White Grapes (1) | Bayanus Yeast (1) | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
+| 🟢 Appenzeller Cheese Curds (1) | Magma Block | Salt | Purple Grapes (1) | Bayanus Yeast (1) | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
+| 🟢 Appenzeller Cheese Curds (1) | Magma Block | Salt | Red Grapes (1) | Bayanus Yeast (1) | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
+| 🟢 Appenzeller Cheese Curds (1) | Magma Block | Salt | White Grapes (1) | Bayanus Yeast (1) | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | 🟢 Asiago Cheese Curds (1) | Magma Block | Salt | Salt | Yellow Dye | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | 🟢 Casu Marzu Cheese Curds (1) | Magma Block | Salt | Rotten Flesh | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | 🟢 Cheddar Curds | Magma Block | Salt | Oranged Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword | 
 | 🟢 Emmentaler Cheese Curds (1) | Magma Block | Salt | Wheat (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
-| ⚪ Gorgonzola Cheese Curds (1) | Magma Block | Salt | Purple Grapes (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
-| ⚪ Gorgonzola Cheese Curds (1) | Magma Block | Salt | Red Grapes (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
-| ⚪ Gorgonzola Cheese Curds (1) | Magma Block | Salt | White Grapes (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
-| ⚪ Gouda Cheese Curds (1) | Magma Block | Salt | Gray Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
-| ⚪ Monterey Cheese Curds (1) | Magma Block | Salt | Red Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
-| ⚪ Parmesan Cheese Curds (1) | Magma Block | Salt | White Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
+| 🟢 Gorgonzola Cheese Curds (1) | Magma Block | Salt | Purple Grapes (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
+| 🟢 Gorgonzola Cheese Curds (1) | Magma Block | Salt | Red Grapes (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
+| 🟢 Gorgonzola Cheese Curds (1) | Magma Block | Salt | White Grapes (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
+| 🟢 Gouda Cheese Curds (1) | Magma Block | Salt | Gray Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
+| 🟢 Monterey Cheese Curds (1) | Magma Block | Salt | Red Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
+| 🟢 Parmesan Cheese Curds (1) | Magma Block | Salt | White Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | 🟢 Provolone Cheese Curds (1) | Magma Block | Salt | Yellow Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | ⚪ Ricotta Cheese Curds (1) | Magma Block | Starter Culture | - | - | Whey (4b) | - | Wooden Sword |
 
