@@ -14,10 +14,9 @@
 | ⚪ Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Stomach (1) |
 
 ## Pancheon
-| Test Case | Heat | Fluid0 | Slot0 |
-| :--- | --- | --- | --- |
-| Starter Culture (1) | Magma Block (2 blocks away) | Milk (1b) | - |
-| Starter Culture (4) | Magma Block (2 blocks away) | Skim Milk (1b) | Starter Culture (1) |
+| Test Case | Fluid0 |
+| :--- | --- |
+| ⚪ Skim Milk (1b), Cream (1b) | Milk (2b) |
 
 ## Culture Jar
 | Test Case | Heat Source | Fluid0 | Slot0 |
