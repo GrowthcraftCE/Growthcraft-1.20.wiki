@@ -2,7 +2,7 @@
 
 ## Brew Kettle
 | Test Case | Lid | Heat | Fluid0 | Slot0 |
-| --- | --- | --- | --- | --- |
+| :--- | --- | --- | --- | --- |
 | 🟢 Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Thistle (8) | 
 | ⚪ Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Red Mushroom (4) |
 
