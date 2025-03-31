@@ -168,3 +168,17 @@
 | ⚪ Aged Monterey Cheese (1) | Waxed Monterey Cheese  |
 | ⚪ Aged Parmesan Cheese (1) | Parmesan Cheese |
 | ⚪ Aged Provolone Cheese (1) | Waxed Provolone Cheese  |
+
+## Knife
+| Test Case | Placed Block |
+| :--- | :--- |
+| ⚪ Appenzeller Cheese Slice (4) | Aged Appenzeller Cheese |
+| ⚪ Asiago Cheese Slice (4) | Aged Asiago Cheese |
+| ⚪ Casu marzu Cheese Slice (4) | Aged Casu Marzu Cheese |
+| 🟢 Cheddar Cheese Slice (4) | Aged Cheddar Cheese |
+| ⚪ Emmentaler Cheese Slice (4) | Aged Emmentaler Cheese  |
+| ⚪ Gorgonzola Cheese Slice (4) | Aged Gorgonzola Cheese |
+| ⚪ Gouda Cheese Slice (4) | Aged Gouda Cheese |
+| ⚪ Monterey Cheese Slice (4) | Aged Monterey Cheese |
+| ⚪ Parmesan Cheese Slice (4) | Aged Parmesan Cheese |
+| ⚪ Provolone Cheese Slice (4) | Aged Provolone Cheese |
