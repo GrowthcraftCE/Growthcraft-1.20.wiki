@@ -1,10 +1,10 @@
 
 
 ## Brew Kettle
-| Test | Lid | Fluid0 | Slot0 | Result | 
-| --- | --- | --- | --- | --- |
-| :black_square_button: Rennet Fluid | Open | Water (4b) | Thistle (16) | Rennet (4b) |
-
+| Test | Lid | Fluid0 | Slot0 |
+| --- | --- | --- | --- |
+| :black_square_button: Rennet Fluid (4b) | Open | Water (4b) | Thistle (16) | 
+| :black_square_button: Rennet Fluid (4b) | Open | Water (4b) | red Mushroom (4) |
 
 
 
