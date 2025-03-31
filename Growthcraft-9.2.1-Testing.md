@@ -15,10 +15,10 @@
 | Starter Culture (4) | Magma Block (2 blocks away) | Skim Milk (1b) | Starter Culture (1) |
 
 ## Culture Jar
-| Test Case | Heat | Fluid0 | Slot0 |
-| :--- | --- | --- | --- |
+| Test Case | Heat Source | Fluid0 | Slot0 |
+| :--- | :--- | :--- | :--- |
 | ⚪ Starter Culture (1) | Magma Block (2 blocks away) | Milk (1b) | - |
-| ⚪ Seishu Yeast (1) | Magma Block (2 blocks away) | Milk (1b) | - |
+| ⚪ Seishu Yeast (1) | Magma Block (2 blocks away) | Rice Water (1b) | - |
 | ⚪ Starter Culture (4) | Magma Block (2 blocks away) | Skim Milk (1b) | Starter Culture (1) |
 | ⚪ Bayanus Yeast (4) | Magma Block (2 blocks away) | Red Grape Juice (1b) | Bayanus Yeast (1) |
 | ⚪ Bayanus Yeast (4) | Magma Block (2 blocks away) | Purple Grape Juice (1b) | Bayanus Yeast (1) |
