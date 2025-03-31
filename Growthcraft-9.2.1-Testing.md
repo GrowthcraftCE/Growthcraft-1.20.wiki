@@ -5,6 +5,26 @@
 | 🟢 | Passed |
 | 🔴 | Failed |
 
+## World Gen
+Salt Ore
+
+## Loot Tables
+| Test Case | Block Harvest (Chance) |
+| :--- | :--- |
+| ⚪ Salt (2 to 5) | Salt Ore (100% Qty Random) |
+| ⚪ Stomach (1) | Cow (5%) |
+| ⚪ Brewer's Yeast (1) | Grass (10%) |
+| ⚪ Bayanus Yeast (1) | Grass (10%) |
+| ⚪ Lager Yeast (1) | Snow (10%) |
+| ⚪ Ehtereal Yeast (1) | Chorus Flower (20%) |
+| ⚪ Purple Grape Seeds (1) | Grass (10%) |
+| ⚪ Red Grape Seeds (1) | Grass (10%) |
+| ⚪ White Grape Seeds (1) | Grass (10%) |
+| ⚪ Thistle Seeds (1) | Grass (15%) |
+| ⚪ Hops Seeds (1) | Grass (7%) |
+| ⚪ Rice Seeds (1) | Grass, Tall Grass (0.5%) |
+| ⚪ Rice Seeds (1) | Swamp/River Biomes - Grass, Tall Grass (30% Replace, 55% Void) |
+
 ## Crafting Recipes (2x2)
 | Test Case | 
 | :--- |
@@ -20,6 +40,25 @@
 | :--- |
 | - |
 
+## Roaster
+| Test Case | Heat Source | Roast Level | Slot0 | 
+| :--- | :--- | :--- | :--- |
+| ⚪ Steak (1) | Magma Block | 1 | Raw Beef (1) |
+| ⚪ Cooked Chicken (1) | Magma Block | 1 | Raw Chicken (1) |
+| ⚪ Cooked Salmon (1) | Magma Block | 1 | Raw Salmon (1) |
+| ⚪ Cooked Porkchop  (1) | Magma Block | 1 | Raw Porkchop (1) |
+| ⚪ Cooked Cod (1) | Magma Block | 1 | Raw Cod (1) |
+| ⚪ Cooked Mutton (1) | Magma Block | 1 | Raw Mutton (1) |
+| ⚪ Cooked Rabbit (1) | Magma Block | 1 | Raw Rabbit (1) |
+| 🟢 Pale Golden Roasted Grain (1) | Magma Block | 1 | Grain (1) |
+| 🟢 Golden Roasted Grain (1) | Magma Block | 2 | Grain (1) |
+| 🟢 Amber Roasted Grain (1) | Magma Block | 3 | Grain (1) |
+| 🟢 Deep Amber Roasted Grain (1) | Magma Block | 4 | Grain (1) |
+| 🟢 Copper Roasted Grain (1) | Magma Block | 5 | Grain (1) |
+| ⚪ Deep Copper Roasted Grain (1) | Magma Block | 6 | Grain (1) |
+| ⚪ Brown Roasted Grain (1) | Magma Block | 7 | Grain (1) |
+| ⚪ Dark Roasted Grain (1) | Magma Block | 8 | Grain (1) |
+
 ## Brew Kettle
 | Test Case | Lid | Heat | Fluid0 | Slot0 |
 | :--- | --- | --- | --- | --- |
@@ -28,24 +67,7 @@
 | 🟢 Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Brown Mushroom (4) |
 | 🟢 Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Stomach (1) |
 
-## Roaster
-| Test Case | Heat Source | Roast Level | Slot0 | 
-| :--- | :--- | :--- | :--- |
-| ⚪ Steak (1) | Magma Block |  |  |
-| ⚪ Cooked Chicken (1) | Magma Block |  |  |
-| ⚪ Cooked Salmon (1) | Magma Block |  |  |
-| ⚪ Cooked Porkchop  (1) | Magma Block |  |  |
-| ⚪ Cooked Cod (1) | Magma Block |  |  |
-| ⚪ Cooked Mutton (1) | Magma Block |  |  |
-| ⚪ Cooked Rabbit (1) | Magma Block |  |  |
-| 🟢 Pale Golden Roasted Grain (1) | Magma Block | 1 | Grain (1) |
-| 🟢 Golden Roasted Grain (1) | Magma Block | 2 | Grain (1) |
-| ⚪ Amber Roasted Grain (1) | Magma Block | 3 | Grain (1) |
-| ⚪ Deep Amber Roasted Grain (1) | Magma Block | 4 | Grain (1) |
-| ⚪ Copper Roasted Grain (1) | Magma Block | 5 | Grain (1) |
-| ⚪ Deep Copper Roasted Grain (1) | Magma Block | 6 | Grain (1) |
-| ⚪ Brown Roasted Grain (1) | Magma Block | 7 | Grain (1) |
-| ⚪ Dark Roasted Grain (1) | Magma Block | 8 | Grain (1) |
+
 
 ## Fruit Press
 
