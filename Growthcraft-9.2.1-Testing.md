@@ -1,4 +1,9 @@
 
+| Icon | Meaning |
+| :--- | :--- |
+| ⚪ | ToDo |
+| 🟢 | Passed |
+| 🔴 | Failed |
 
 ## Brew Kettle
 | Test Case | Lid | Heat | Fluid0 | Slot0 |
