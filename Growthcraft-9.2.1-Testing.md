@@ -1,21 +1,18 @@
 
 
 ## Brew Kettle
-| Test | Lid | Fluid0 | Slot0 |
-| --- | --- | --- | --- |
-| :black_square_button: Rennet Fluid (4b) | Open | Water (4b) | Thistle (16) | 
-| :black_square_button: Rennet Fluid (4b) | Open | Water (4b) | red Mushroom (4) |
-
-
-
+| Test Case | Lid | Heat | Fluid0 | Slot0 |
+| --- | --- | --- | --- | --- |
+| 🟢 Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Thistle (8) | 
+| ⚪ Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Red Mushroom (4) |
 
 ## Mixing Vat
-| Test | Slot0 | Slot1 | Slot2 | Fluid0 | Fluid1 | Activator |
-| --- | --- | --- | --- | --- | --- | --- |
-| ✅ Cheddar Curds | Salt | Oranged Dye | - | Cultured Milk | Rennet | Wooden Sword | 
+| Test Case | Heat | Slot0 | Slot1 | Slot2 | Fluid0 | Fluid1 | Activator |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 🟢 Cheddar Curds | Magma Block | Salt | Oranged Dye | - | Cultured Milk | Rennet | Wooden Sword | 
 
 ## Hanging Curds
-| Test | Hanging | Tool |
+| Test | Hanging | Harvest Tool |
 | --- | --- | --- |
 | ✅ Cheddar Cheese Curds (Drained) | Cheddar Cheese Curds | No Tool |
 | ✅ Asiago Cheese Curds (Drained) | Asiago Cheese Curds | No Tool |
