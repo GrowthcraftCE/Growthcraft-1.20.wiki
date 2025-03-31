@@ -31,7 +31,7 @@
 ## Crafting Recipes (2x2)
 | Test Case | Recipe Type | Recipe |
 | :--- | :--- | :--- |
-| ⚪ Ricotta Cheese (1) | Shapeless | Bowl (1), Ricotta Cheese Curds (Drained) (2) |
+| 🟢 Ricotta Cheese (1) | Shapeless | Bowl (1), Ricotta Cheese Curds (Drained) (2) |
 
 ## Crafting Recipes (3x3)
 | Test Case | Recipe Type | Recipe |
@@ -131,7 +131,7 @@
 | 🟢 Monterey Cheese Curds (Drained) | Monterey Cheese Curds | No Tool |
 | 🟢 Parmesan Cheese Curds (Drained) | Parmesan Cheese Curds | No Tool |
 | 🟢 Provolone Cheese Curds (Drained) | Provolone Cheese Curds | No Tool |
-| ⚪ Ricotta Cheese Curds (Drained) | Ricotta Cheese Curds | No Tool |
+| 🟢 Ricotta Cheese Curds (Drained) | Ricotta Cheese Curds | No Tool |
 
 ## Cheese Press
 | Test Case | Slot0 | Tool |
