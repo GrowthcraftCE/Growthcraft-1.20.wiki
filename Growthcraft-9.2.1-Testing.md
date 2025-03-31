@@ -12,12 +12,12 @@
 ## Mixing Vat
 | Test | Slot0 | Slot1 | Slot2 | Fluid0 | Fluid1 | Activator |
 | --- | --- | --- | --- | --- | --- | --- |
-| :white_check_mark: Cheddar Curds | Salt | Oranged Dye | - | Cultured Milk | Rennet | Wooden Sword | 
+| ✅ Cheddar Curds | Salt | Oranged Dye | - | Cultured Milk | Rennet | Wooden Sword | 
 
 ## Hanging Curds
-| Test | Tool |
-| --- | --- |
-| ✅ Cheddar Cheese Curds (Drained) | No Tool |
-| ✅ Asiago Cheese Curds (Drained) | No Tool |
+| Test | Hanging | Tool |
+| --- | --- | --- |
+| ✅ Cheddar Cheese Curds (Drained) | Cheddar Cheese Curds | No Tool |
+| ✅ Asiago Cheese Curds (Drained) | Asiago Cheese Curds | No Tool |
 
 ## Cheese Press
