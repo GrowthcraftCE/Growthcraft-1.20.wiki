@@ -172,13 +172,29 @@
 ## Knife
 | Test Case | Placed Block |
 | :--- | :--- |
-| ⚪ Appenzeller Cheese Slice (4) | Aged Appenzeller Cheese |
-| 🟢 Asiago Cheese Slice (4) | Aged Asiago Cheese |
-| ⚪ Casu Marzu Cheese Slice (4) | Aged Casu Marzu Cheese |
-| 🟢 Cheddar Cheese Slice (4) | Aged Cheddar Cheese |
-| ⚪ Emmentaler Cheese Slice (4) | Aged Emmentaler Cheese  |
-| ⚪ Gorgonzola Cheese Slice (4) | Aged Gorgonzola Cheese |
-| ⚪ Gouda Cheese Slice (4) | Aged Gouda Cheese |
-| ⚪ Monterey Cheese Slice (4) | Aged Monterey Cheese |
-| ⚪ Parmesan Cheese Slice (4) | Aged Parmesan Cheese |
-| ⚪ Provolone Cheese Slice (4) | Aged Provolone Cheese |
+| ⚪ Appenzeller Cheese Slice (4) | Aged Appenzeller Cheese (1) |
+| ⚪ Appenzeller Cheese Slice (8) | Aged Appenzeller Cheese (2) |
+| 🟢 Asiago Cheese Slice (4) | Aged Asiago Cheese (1) |
+| ⚪ Asiago Cheese Slice (8) | Aged Asiago Cheese (2) |
+| ⚪ Casu Marzu Cheese Slice (4) | Aged Casu Marzu Cheese (1) |
+| ⚪ Casu Marzu Cheese Slice (8) | Aged Casu Marzu Cheese (2) |
+| 🟢 Cheddar Cheese Slice (4) | Aged Cheddar Cheese (1) |
+| 🟢 Cheddar Cheese Slice (8) | Aged Cheddar Cheese (2) |
+| ⚪ Emmentaler Cheese Slice (4) | Aged Emmentaler Cheese (1)  |
+| ⚪ Emmentaler Cheese Slice (8) | Aged Emmentaler Cheese (2)  |
+| ⚪ Gorgonzola Cheese Slice (4) | Aged Gorgonzola Cheese (1) |
+| ⚪ Gorgonzola Cheese Slice (8) | Aged Gorgonzola Cheese (2) |
+| ⚪ Gouda Cheese Slice (4) | Aged Gouda Cheese (1) |
+| ⚪ Gouda Cheese Slice (8) | Aged Gouda Cheese (2) |
+| ⚪ Monterey Cheese Slice (4) | Aged Monterey Cheese (1) |
+| ⚪ Monterey Cheese Slice (8) | Aged Monterey Cheese (2) |
+| ⚪ Parmesan Cheese Slice (4) | Aged Parmesan Cheese (1) |
+| ⚪ Parmesan Cheese Slice (8) | Aged Parmesan Cheese (2) |
+| ⚪ Provolone Cheese Slice (4) | Aged Provolone Cheese (1) |
+| ⚪ Provolone Cheese Slice (8) | Aged Provolone Cheese (2) |
+
+
+
+
+
+
