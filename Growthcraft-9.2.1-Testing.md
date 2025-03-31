@@ -13,6 +13,32 @@
 | ⚪ Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Brown Mushroom (4) |
 | ⚪ Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Stomach (1) |
 
+## Roaster
+| Test Case | Heat Source | Roast Level | Slot0 | 
+| Steak (1)
+| Cooked Chicken (1)
+| Cooked Salmon (1)
+| Cooked Porkchop
+| Cooked Cod
+| Cooked Mutton
+| Cooked Rabbit
+Pale Golden Roasted Grain
+Golden Roasted Grain
+Amber Roasted Grain
+Deep Amber Roasted Grain
+Copper Roasted Grain
+Deep Copper Roasted Grain
+Brown Roasted Grain
+Dark Roasted Grain
+
+
+
+
+
+## Fruit Press
+
+## Fermenter
+
 ## Pancheon
 | Test Case | Fluid0 |
 | :--- | --- |
@@ -52,6 +78,8 @@
 | ⚪ Provolone Cheese Curds (1) | Magma Block | Salt | Yellow Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | ⚪ Ricotta Cheese Curds (1) | Magma Block | Starter Culture | - | - | Whey (4b) | - | Wooden Sword |
 
+## Churn
+
 ## Hanging Curds
 | Test | Hanging | Harvest Tool |
 | --- | --- | --- |
@@ -59,3 +87,18 @@
 | ✅ Asiago Cheese Curds (Drained) | Asiago Cheese Curds | No Tool |
 
 ## Cheese Press
+| Test Case | Slot0 | Tool |
+| :--- | :--- | :--- |
+| ⚪ Appenzeller Cheese (1) | Appenzeller Cheese Curds (Drained) (1) | Wrench |
+| ⚪ Asiago Cheese (1) | Asiago Cheese Curds (Drained) (1) | Wrench |
+| ⚪ Casu Marzu Cheese (1) | Casu Marzu Cheese Curds (Drained) (1) | Wrench |
+| 🟢 Cheddar Cheese (1) | Cheddar Cheese Curds (Drained) (1) | Wrench |
+| ⚪ Emmentaler Cheese (1) | Emmentaler Cheese Curds (Drained) (1) | Wrench |
+| ⚪ Gorgonzola Cheese (1) | Gorgonzola Cheese Curds (Drained) (1) | Wrench |
+| ⚪ Gouda Cheese (1) | Gouda Cheese Curds (Drained) (1) | Wrench |
+| ⚪ Monterey Cheese (1) | Monterey Cheese Curds (Drained) (1) | Wrench |
+| ⚪ Parmesan Cheese (1) | Parmesan Cheese Curds (Drained) (1) | Wrench |
+| ⚪ Provolone Cheese (1) | Provolone Cheese Curds (Drained) (1) | Wrench |
+
+## Cheese Aging
+
