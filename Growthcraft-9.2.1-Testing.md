@@ -36,6 +36,7 @@
 ## Mixing Vat
 | Test Case | Heat | Slot0 | Slot1 | Slot2 | Fluid0 | Fluid1 | Activator |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🟢 Cultured Milk (4b), Whey (1b) | Magma Block | Starter Culture | - | - | Milk (4b) | Rennet (1b) | Stick |
 | 🟢 Cheddar Curds | Magma Block | Salt | Oranged Dye | - | Cultured Milk | Rennet | Wooden Sword | 
 
 ## Hanging Curds
