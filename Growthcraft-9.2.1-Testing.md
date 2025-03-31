@@ -4,16 +4,17 @@
 | ⚪ | ToDo |
 | 🟢 | Passed |
 | 🔴 | Failed |
+| ⚡ | In Progress |
 
 ## World Gen
 | Test Case |
 | :--- |
-| ⚪ Salt Ore |
+| 🟢 Salt Ore |
 
 ## Loot Tables
 | Test Case | Block Harvest (Chance) |
 | :--- | :--- |
-| ⚪ Salt (2 to 5) | Salt Ore (100% Qty Random) |
+| 🟢 Salt (2 to 5) | Salt Ore (100% Qty Random) |
 | ⚪ Stomach (1) | Cow (5%) |
 | ⚪ Brewer's Yeast (1) | Grass (10%) |
 | ⚪ Bayanus Yeast (1) | Grass (10%) |
@@ -28,9 +29,9 @@
 | ⚪ Rice Seeds (1) | Swamp/River Biomes - Grass, Tall Grass (30% Replace, 55% Void) |
 
 ## Crafting Recipes (2x2)
-| Test Case | 
-| :--- |
-| ⚪ - |
+| Test Case | Recipe Type | Recipe |
+| :--- | :--- | :--- |
+| ⚪ Ricotta Cheese (1) | Shapeless | Bowl (1), Ricotta Cheese Curds (Drained) (2) |
 
 ## Crafting Recipes (3x3)
 | Test Case | Recipe Type | Recipe |
@@ -113,36 +114,36 @@
 | 🟢 Monterey Cheese Curds (1) | Magma Block | Salt | Red Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | 🟢 Parmesan Cheese Curds (1) | Magma Block | Salt | White Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | 🟢 Provolone Cheese Curds (1) | Magma Block | Salt | Yellow Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
-| ⚪ Ricotta Cheese Curds (1) | Magma Block | Starter Culture | - | - | Whey (4b) | - | Wooden Sword |
+| 🟢 Ricotta Cheese Curds (1) | Magma Block | Starter Culture | - | - | Whey (4b) | - | Wooden Sword |
 
 ## Churn
 
 ## Hanging Curds
 | Test | Hanging | Harvest Tool |
 | :--- | :--- | :--- |
-| ⚪ Appenzeller Cheese Curds (Drained) | Appenzeller Cheese Curds | No Tool |
+| 🟢 Appenzeller Cheese Curds (Drained) | Appenzeller Cheese Curds | No Tool |
 | 🟢 Asiago Cheese Curds (Drained) | Asiago Cheese Curds | No Tool |
 | 🟢 Cazu Marzu Cheese Curds (Drained) | Cazu Marzu Cheese Curds | No Tool |
 | 🟢 Cheddar Cheese Curds (Drained) | Cheddar Cheese Curds | No Tool |
-| ⚪ Emmentaler Cheese Curds (Drained) | Emmentaler Cheese Curds | No Tool |
-| ⚪ Gorgonzola Cheese Curds (Drained) | Gorgonzola Cheese Curds | No Tool |
-| ⚪ Gouda Cheese Curds (Drained) | Gouda Cheese Curds | No Tool |
-| ⚪ Monterey Cheese Curds (Drained) | Monterey Cheese Curds | No Tool |
-| ⚪ Parmesan Cheese Curds (Drained) | Parmesan Cheese Curds | No Tool |
+| 🟢 Emmentaler Cheese Curds (Drained) | Emmentaler Cheese Curds | No Tool |
+| 🟢 Gorgonzola Cheese Curds (Drained) | Gorgonzola Cheese Curds | No Tool |
+| 🟢 Gouda Cheese Curds (Drained) | Gouda Cheese Curds | No Tool |
+| 🟢 Monterey Cheese Curds (Drained) | Monterey Cheese Curds | No Tool |
+| 🟢 Parmesan Cheese Curds (Drained) | Parmesan Cheese Curds | No Tool |
 | 🟢 Provolone Cheese Curds (Drained) | Provolone Cheese Curds | No Tool |
 | ⚪ Ricotta Cheese Curds (Drained) | Ricotta Cheese Curds | No Tool |
 
 ## Cheese Press
 | Test Case | Slot0 | Tool |
 | :--- | :--- | :--- |
-| ⚪ Appenzeller Cheese (1) | Appenzeller Cheese Curds (Drained) (1) | Wrench |
+| ⚪⚡ Appenzeller Cheese (1) | Appenzeller Cheese Curds (Drained) (1) | Wrench |
 | 🟢 Asiago Cheese (1) | Asiago Cheese Curds (Drained) (1) | Wrench |
 | 🟢 Casu Marzu Cheese (1) | Casu Marzu Cheese Curds (Drained) (1) | Wrench |
 | 🟢 Cheddar Cheese (1) | Cheddar Cheese Curds (Drained) (1) | Wrench |
-| ⚪ Emmentaler Cheese (1) | Emmentaler Cheese Curds (Drained) (1) | Wrench |
+| 🟢 Emmentaler Cheese (1) | Emmentaler Cheese Curds (Drained) (1) | Wrench |
 | ⚪ Gorgonzola Cheese (1) | Gorgonzola Cheese Curds (Drained) (1) | Wrench |
 | ⚪ Gouda Cheese (1) | Gouda Cheese Curds (Drained) (1) | Wrench |
-| ⚪ Monterey Cheese (1) | Monterey Cheese Curds (Drained) (1) | Wrench |
+| ⚪⚡ Monterey Cheese (1) | Monterey Cheese Curds (Drained) (1) | Wrench |
 | ⚪ Parmesan Cheese (1) | Parmesan Cheese Curds (Drained) (1) | Wrench |
 | 🟢 Provolone Cheese (1) | Provolone Cheese Curds (Drained) (1) | Wrench |
 
