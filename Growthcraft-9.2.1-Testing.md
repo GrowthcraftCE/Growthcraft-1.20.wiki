@@ -106,7 +106,7 @@
 | 🟢 Asiago Cheese Curds (1) | Magma Block | Salt | Salt | Yellow Dye | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | 🟢 Casu Marzu Cheese Curds (1) | Magma Block | Salt | Rotten Flesh | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | 🟢 Cheddar Curds | Magma Block | Salt | Oranged Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword | 
-| ⚪ Emmentaler Cheese Curds (1) | Magma Block | Salt | Wheat (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
+| 🟢 Emmentaler Cheese Curds (1) | Magma Block | Salt | Wheat (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | ⚪ Gorgonzola Cheese Curds (1) | Magma Block | Salt | Purple Grapes (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | ⚪ Gorgonzola Cheese Curds (1) | Magma Block | Salt | Red Grapes (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | ⚪ Gorgonzola Cheese Curds (1) | Magma Block | Salt | White Grapes (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
@@ -137,15 +137,15 @@
 | Test Case | Slot0 | Tool |
 | :--- | :--- | :--- |
 | ⚪ Appenzeller Cheese (1) | Appenzeller Cheese Curds (Drained) (1) | Wrench |
-| ⚪ Asiago Cheese (1) | Asiago Cheese Curds (Drained) (1) | Wrench |
-| ⚪ Casu Marzu Cheese (1) | Casu Marzu Cheese Curds (Drained) (1) | Wrench |
+| 🟢 Asiago Cheese (1) | Asiago Cheese Curds (Drained) (1) | Wrench |
+| 🟢 Casu Marzu Cheese (1) | Casu Marzu Cheese Curds (Drained) (1) | Wrench |
 | 🟢 Cheddar Cheese (1) | Cheddar Cheese Curds (Drained) (1) | Wrench |
 | ⚪ Emmentaler Cheese (1) | Emmentaler Cheese Curds (Drained) (1) | Wrench |
 | ⚪ Gorgonzola Cheese (1) | Gorgonzola Cheese Curds (Drained) (1) | Wrench |
 | ⚪ Gouda Cheese (1) | Gouda Cheese Curds (Drained) (1) | Wrench |
 | ⚪ Monterey Cheese (1) | Monterey Cheese Curds (Drained) (1) | Wrench |
 | ⚪ Parmesan Cheese (1) | Parmesan Cheese Curds (Drained) (1) | Wrench |
-| ⚪ Provolone Cheese (1) | Provolone Cheese Curds (Drained) (1) | Wrench |
+| 🟢 Provolone Cheese (1) | Provolone Cheese Curds (Drained) (1) | Wrench |
 
 ## Cheese Waxing
 | Test Case | Cheese Block (Placed) | Wax Applied |
@@ -153,14 +153,14 @@
 | 🟢 Waxed Cheddar Cheese (1) | Cheddar Cheese | Beeswax (Red) |
 | ⚪ Waxed Gouda Chees (1) | Gouda Cheese | Beeswax |
 | ⚪ Waxed Monterey Cheese (1) | Monterey Cheese | Beeswax (Black)
-| ⚪ Waxed Provolone Cheese (1) | Provolone Cheese | Beeswax (White)
+| 🟢 Waxed Provolone Cheese (1) | Provolone Cheese | Beeswax (White)
 
 ## Cheese Aging
 | Test Case | Cheese Block (Placed) |
 | :--- | :--- |
 | ⚪ Aged Appenzeller Cheese (1) | Appenzeller Cheese |
 | 🟢 Aged Asiago Cheese (1) | Asiago Cheese |
-| ⚪ Aged Casu marzu Cheese (1) | Casu marzu Cheese |
+| ⚪ Aged Casu Marzu Cheese (1) | Casu Marzu Cheese |
 | 🟢 Aged Cheddar Cheese (1) | Waxed Cheddar Cheese  |
 | ⚪ Aged Emmentaler Cheese (1) | Emmentaler Cheese  |
 | ⚪ Aged Gorgonzola Cheese (1) | Gorgonzola Cheese  |
@@ -174,7 +174,7 @@
 | :--- | :--- |
 | ⚪ Appenzeller Cheese Slice (4) | Aged Appenzeller Cheese |
 | ⚪ Asiago Cheese Slice (4) | Aged Asiago Cheese |
-| ⚪ Casu marzu Cheese Slice (4) | Aged Casu Marzu Cheese |
+| ⚪ Casu Marzu Cheese Slice (4) | Aged Casu Marzu Cheese |
 | 🟢 Cheddar Cheese Slice (4) | Aged Cheddar Cheese |
 | ⚪ Emmentaler Cheese Slice (4) | Aged Emmentaler Cheese  |
 | ⚪ Gorgonzola Cheese Slice (4) | Aged Gorgonzola Cheese |
