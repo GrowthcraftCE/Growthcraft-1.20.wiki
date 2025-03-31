@@ -82,9 +82,9 @@ Dark Roasted Grain
 
 ## Hanging Curds
 | Test | Hanging | Harvest Tool |
-| --- | --- | --- |
-| ✅ Cheddar Cheese Curds (Drained) | Cheddar Cheese Curds | No Tool |
-| ✅ Asiago Cheese Curds (Drained) | Asiago Cheese Curds | No Tool |
+| :--- | :--- | :--- |
+| 🟢 Cheddar Cheese Curds (Drained) | Cheddar Cheese Curds | No Tool |
+| 🟢 Asiago Cheese Curds (Drained) | Asiago Cheese Curds | No Tool |
 
 ## Cheese Press
 | Test Case | Slot0 | Tool |
@@ -100,5 +100,24 @@ Dark Roasted Grain
 | ⚪ Parmesan Cheese (1) | Parmesan Cheese Curds (Drained) (1) | Wrench |
 | ⚪ Provolone Cheese (1) | Provolone Cheese Curds (Drained) (1) | Wrench |
 
-## Cheese Aging
+## Cheese Waxing
+| Test Case | Cheese Block (Placed) | Wax Applied |
+| :--- | :--- | :--- |
+| ⚪ Waxed Cheddar Cheese (1) | Cheddar Cheese | Beeswax (Red) |
+| ⚪ Waxed Gouda Chees (1) | Gouda Cheese | Beeswax |
+| ⚪ Waxed Monterey Cheese (1) | Monterey Cheese | Beeswax (Black)
+| ⚪ Waxed Provolone Cheese (1) | Provolone Cheese | Beeswax (White)
 
+## Cheese Aging
+| Test Case | Cheese Block (Placed) |
+| :--- | :--- |
+| ⚪ Aged Appenzeller Cheese (1) | Appenzeller Cheese |
+| ⚪ Aged Asiago Cheese (1) | Asiago Cheese |
+| ⚪ Aged Casu marzu Cheese (1) | Casu marzu Cheese |
+| ⚪ Aged Cheddar Cheese (1) | Waxed Cheddar Cheese  |
+| ⚪ Aged Emmentaler Cheese (1) | Emmentaler Cheese  |
+| ⚪ Aged Gorgonzola Cheese (1) | Gorgonzola Cheese  |
+| ⚪ Aged Gouda Cheese (1) | Waxed Gouda Cheese  |
+| ⚪ Aged Monterey Cheese (1) | Waxed Monterey Cheese  |
+| ⚪ Aged Parmesan Cheese (1) | Parmesan Cheese |
+| ⚪ Aged Provolone Cheese (1) | Waxed Provolone Cheese  |
