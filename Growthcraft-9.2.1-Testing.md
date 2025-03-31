@@ -7,6 +7,7 @@
 
 ## World Gen
 | Test Case |
+| :--- |
 | ⚪ Salt Ore |
 
 ## Loot Tables
@@ -32,10 +33,11 @@
 | - |
 
 ## Crafting Recipes (3x3)
-| Test Case | Recipe Type | 
-| :--- |
-| Salt Block (1) |
-| Salt (9) |
+| Test Case | Recipe Type | Recipe |
+| :--- | :--- | :--- |
+| Salt Block (1) | :--- |
+| Salt (9) | :--- |
+| Grain (4) | Shapeless | Wheat (4) |
 
 ## Stonecutting Recipes
 | Test Case | 
