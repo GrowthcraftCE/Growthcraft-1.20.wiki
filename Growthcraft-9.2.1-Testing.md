@@ -10,26 +10,26 @@
 | :--- | --- | --- | --- | --- |
 | 🟢 Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Thistle (8) | 
 | 🟢 Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Red Mushroom (4) |
-| ⚪ Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Brown Mushroom (4) |
-| ⚪ Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Stomach (1) |
+| 🟢 Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Brown Mushroom (4) |
+| 🟢 Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Stomach (1) |
 
 ## Roaster
 | Test Case | Heat Source | Roast Level | Slot0 | 
-| Steak (1)
-| Cooked Chicken (1)
-| Cooked Salmon (1)
-| Cooked Porkchop
-| Cooked Cod
-| Cooked Mutton
-| Cooked Rabbit
-Pale Golden Roasted Grain
-Golden Roasted Grain
-Amber Roasted Grain
-Deep Amber Roasted Grain
-Copper Roasted Grain
-Deep Copper Roasted Grain
-Brown Roasted Grain
-Dark Roasted Grain
+| ⚪ Steak (1) | Magma Block |  |  |
+| ⚪ Cooked Chicken (1) | Magma Block |  |  |
+| ⚪ Cooked Salmon (1) | Magma Block |  |  |
+| ⚪ Cooked Porkchop  (1) | Magma Block |  |  |
+| ⚪ Cooked Cod (1) | Magma Block |  |  |
+| ⚪ Cooked Mutton (1) | Magma Block |  |  |
+| ⚪ Cooked Rabbit (1) | Magma Block |  |  |
+| ⚪ Pale Golden Roasted Grain (1) | Magma Block | 1 | Grain (1) |
+| ⚪ Golden Roasted Grain (1) | Magma Block | 2 | Grain (1) |
+| ⚪ Amber Roasted Grain (1) | Magma Block | 3 | Grain (1) |
+| ⚪ Deep Amber Roasted Grain (1) | Magma Block | 4 | Grain (1) |
+| ⚪ Copper Roasted Grain (1) | Magma Block | 5 | Grain (1) |
+| ⚪ Deep Copper Roasted Grain (1) | Magma Block | 6 | Grain (1) |
+| ⚪ Brown Roasted Grain (1) | Magma Block | 7 | Grain (1) |
+| ⚪ Dark Roasted Grain (1) | Magma Block | 8 | Grain (1) |
 
 ## Fruit Press
 
