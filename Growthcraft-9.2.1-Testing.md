@@ -2,7 +2,7 @@
 
 ## Brew Kettle
 | Test | Lid | Fluid0 | Slot0 | Result | 
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | :black_square_button: | Open | Water (4b) | Thistle (16) | Rennet (4b) |
 
 
