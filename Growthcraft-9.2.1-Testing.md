@@ -141,17 +141,17 @@
 | 🟢 Casu Marzu Cheese (1) | Casu Marzu Cheese Curds (Drained) (1) | Wrench |
 | 🟢 Cheddar Cheese (1) | Cheddar Cheese Curds (Drained) (1) | Wrench |
 | 🟢 Emmentaler Cheese (1) | Emmentaler Cheese Curds (Drained) (1) | Wrench |
-| ⚪ Gorgonzola Cheese (1) | Gorgonzola Cheese Curds (Drained) (1) | Wrench |
-| ⚪⚡Gouda Cheese (1) | Gouda Cheese Curds (Drained) (1) | Wrench |
+| ⚪⚡Gorgonzola Cheese (1) | Gorgonzola Cheese Curds (Drained) (1) | Wrench |
+| 🟢 Gouda Cheese (1) | Gouda Cheese Curds (Drained) (1) | Wrench |
 | 🟢 Monterey Cheese (1) | Monterey Cheese Curds (Drained) (1) | Wrench |
-| ⚪⚡Parmesan Cheese (1) | Parmesan Cheese Curds (Drained) (1) | Wrench |
+| 🟢 Parmesan Cheese (1) | Parmesan Cheese Curds (Drained) (1) | Wrench |
 | 🟢 Provolone Cheese (1) | Provolone Cheese Curds (Drained) (1) | Wrench |
 
 ## Cheese Waxing
 | Test Case | Cheese Block (Placed) | Wax Applied |
 | :--- | :--- | :--- |
 | 🟢 Waxed Cheddar Cheese (1) | Cheddar Cheese | Beeswax (Red) |
-| ⚪ Waxed Gouda Chees (1) | Gouda Cheese | Beeswax |
+| 🟢 Waxed Gouda Cheese (1) | Gouda Cheese | Beeswax |
 | 🟢 Waxed Monterey Cheese (1) | Monterey Cheese | Beeswax (Black)
 | 🟢 Waxed Provolone Cheese (1) | Provolone Cheese | Beeswax (White)
 
@@ -164,9 +164,9 @@
 | 🟢 Aged Cheddar Cheese (1) | Waxed Cheddar Cheese  |
 | ⚪⚡ Aged Emmentaler Cheese (1) | Emmentaler Cheese  |
 | ⚪ Aged Gorgonzola Cheese (1) | Gorgonzola Cheese  |
-| ⚪ Aged Gouda Cheese (1) | Waxed Gouda Cheese  |
+| ⚪⚡Aged Gouda Cheese (1) | Waxed Gouda Cheese  |
 | ⚪⚡ Aged Monterey Cheese (1) | Waxed Monterey Cheese  |
-| ⚪ Aged Parmesan Cheese (1) | Parmesan Cheese |
+| ⚪⚡ Aged Parmesan Cheese (1) | Parmesan Cheese |
 | ⚪⚡ Aged Provolone Cheese (1) | Waxed Provolone Cheese  |
 
 ## Knife
