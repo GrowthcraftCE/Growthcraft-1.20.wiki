@@ -6,7 +6,8 @@
 | 🔴 | Failed |
 
 ## World Gen
-Salt Ore
+| Test Case |
+| ⚪ Salt Ore |
 
 ## Loot Tables
 | Test Case | Block Harvest (Chance) |
@@ -31,9 +32,10 @@ Salt Ore
 | - |
 
 ## Crafting Recipes (3x3)
-| Test Case |
+| Test Case | Recipe Type | 
 | :--- |
-| - |
+| Salt Block (1) |
+| Salt (9) |
 
 ## Stonecutting Recipes
 | Test Case | 
@@ -55,9 +57,9 @@ Salt Ore
 | 🟢 Amber Roasted Grain (1) | Magma Block | 3 | Grain (1) |
 | 🟢 Deep Amber Roasted Grain (1) | Magma Block | 4 | Grain (1) |
 | 🟢 Copper Roasted Grain (1) | Magma Block | 5 | Grain (1) |
-| ⚪ Deep Copper Roasted Grain (1) | Magma Block | 6 | Grain (1) |
-| ⚪ Brown Roasted Grain (1) | Magma Block | 7 | Grain (1) |
-| ⚪ Dark Roasted Grain (1) | Magma Block | 8 | Grain (1) |
+| 🟢 Deep Copper Roasted Grain (1) | Magma Block | 6 | Grain (1) |
+| 🟢 Brown Roasted Grain (1) | Magma Block | 7 | Grain (1) |
+| 🟢 Dark Roasted Grain (1) | Magma Block | 8 | Grain (1) |
 
 ## Brew Kettle
 | Test Case | Lid | Heat | Fluid0 | Slot0 |
