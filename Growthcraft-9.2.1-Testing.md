@@ -38,8 +38,8 @@
 | ⚪ Cooked Cod (1) | Magma Block |  |  |
 | ⚪ Cooked Mutton (1) | Magma Block |  |  |
 | ⚪ Cooked Rabbit (1) | Magma Block |  |  |
-| ⚪ Pale Golden Roasted Grain (1) | Magma Block | 1 | Grain (1) |
-| ⚪ Golden Roasted Grain (1) | Magma Block | 2 | Grain (1) |
+| 🟢 Pale Golden Roasted Grain (1) | Magma Block | 1 | Grain (1) |
+| 🟢 Golden Roasted Grain (1) | Magma Block | 2 | Grain (1) |
 | ⚪ Amber Roasted Grain (1) | Magma Block | 3 | Grain (1) |
 | ⚪ Deep Amber Roasted Grain (1) | Magma Block | 4 | Grain (1) |
 | ⚪ Copper Roasted Grain (1) | Magma Block | 5 | Grain (1) |
