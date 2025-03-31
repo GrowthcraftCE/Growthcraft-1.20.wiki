@@ -83,9 +83,9 @@
 ## Culture Jar
 | Test Case | Heat Source | Fluid0 | Slot0 |
 | :--- | :--- | :--- | :--- |
-| ⚪ Starter Culture (1) | Magma Block (2 blocks away) | Milk (1b) | - |
+| 🟢 Starter Culture (1) | Magma Block (2 blocks away) | Milk (1b) | - |
 | ⚪ Seishu Yeast (1) | Magma Block (2 blocks away) | Rice Water (1b) | - |
-| ⚪ Starter Culture (4) | Magma Block (2 blocks away) | Skim Milk (1b) | Starter Culture (1) |
+| 🟢 Starter Culture (4) | Magma Block (2 blocks away) | Skim Milk (1b) | Starter Culture (1) |
 | ⚪ Bayanus Yeast (4) | Magma Block (2 blocks away) | Red Grape Juice (1b) | Bayanus Yeast (1) |
 | ⚪ Bayanus Yeast (4) | Magma Block (2 blocks away) | Purple Grape Juice (1b) | Bayanus Yeast (1) |
 | ⚪ Bayanus Yeast (4) | Magma Block (2 blocks away) | White Grape Juice (1b) | Bayanus Yeast (1) |
@@ -101,8 +101,8 @@
 | ⚪ Appenzeller Cheese Curds (1) | Magma Block | Salt | Purple Grapes (1) | Bayanus Yeast (1) | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | ⚪ Appenzeller Cheese Curds (1) | Magma Block | Salt | Red Grapes (1) | Bayanus Yeast (1) | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | ⚪ Appenzeller Cheese Curds (1) | Magma Block | Salt | White Grapes (1) | Bayanus Yeast (1) | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
-| ⚪ Asiago Cheese Curds (1) | Magma Block | Salt | Salt | Yellow Dye | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
-| ⚪ Casu Marzu Cheese Curds (1) | Magma Block | Salt | Rotten Flesh | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
+| 🟢 Asiago Cheese Curds (1) | Magma Block | Salt | Salt | Yellow Dye | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
+| 🟢 Casu Marzu Cheese Curds (1) | Magma Block | Salt | Rotten Flesh | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | 🟢 Cheddar Curds | Magma Block | Salt | Oranged Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword | 
 | ⚪ Emmentaler Cheese Curds (1) | Magma Block | Salt | Wheat (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | ⚪ Gorgonzola Cheese Curds (1) | Magma Block | Salt | Purple Grapes (1) | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
@@ -111,7 +111,7 @@
 | ⚪ Gouda Cheese Curds (1) | Magma Block | Salt | Gray Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | ⚪ Monterey Cheese Curds (1) | Magma Block | Salt | Red Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | ⚪ Parmesan Cheese Curds (1) | Magma Block | Salt | White Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
-| ⚪ Provolone Cheese Curds (1) | Magma Block | Salt | Yellow Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
+| 🟢 Provolone Cheese Curds (1) | Magma Block | Salt | Yellow Dye | - | Cultured Milk (4b) | Rennet (1b) | Wooden Sword |
 | ⚪ Ricotta Cheese Curds (1) | Magma Block | Starter Culture | - | - | Whey (4b) | - | Wooden Sword |
 
 ## Churn
@@ -119,8 +119,17 @@
 ## Hanging Curds
 | Test | Hanging | Harvest Tool |
 | :--- | :--- | :--- |
-| 🟢 Cheddar Cheese Curds (Drained) | Cheddar Cheese Curds | No Tool |
+| ⚪ Appenzeller Cheese Curds (Drained) | Appenzeller Cheese Curds | No Tool |
 | 🟢 Asiago Cheese Curds (Drained) | Asiago Cheese Curds | No Tool |
+| 🟢 Cazu Marzu Cheese Curds (Drained) | Cazu Marzu Cheese Curds | No Tool |
+| 🟢 Cheddar Cheese Curds (Drained) | Cheddar Cheese Curds | No Tool |
+| ⚪ Emmentaler Cheese Curds (Drained) | Emmentaler Cheese Curds | No Tool |
+| ⚪ Gorgonzola Cheese Curds (Drained) | Gorgonzola Cheese Curds | No Tool |
+| ⚪ Gouda Cheese Curds (Drained) | Gouda Cheese Curds | No Tool |
+| ⚪ Monterey Cheese Curds (Drained) | Monterey Cheese Curds | No Tool |
+| ⚪ Parmesan Cheese Curds (Drained) | Parmesan Cheese Curds | No Tool |
+| 🟢 Provolone Cheese Curds (Drained) | Provolone Cheese Curds | No Tool |
+| ⚪ Ricotta Cheese Curds (Drained) | Ricotta Cheese Curds | No Tool |
 
 ## Cheese Press
 | Test Case | Slot0 | Tool |
@@ -148,9 +157,9 @@
 | Test Case | Cheese Block (Placed) |
 | :--- | :--- |
 | ⚪ Aged Appenzeller Cheese (1) | Appenzeller Cheese |
-| ⚪ Aged Asiago Cheese (1) | Asiago Cheese |
+| 🟢 Aged Asiago Cheese (1) | Asiago Cheese |
 | ⚪ Aged Casu marzu Cheese (1) | Casu marzu Cheese |
-| ⚪ Aged Cheddar Cheese (1) | Waxed Cheddar Cheese  |
+| 🟢 Aged Cheddar Cheese (1) | Waxed Cheddar Cheese  |
 | ⚪ Aged Emmentaler Cheese (1) | Emmentaler Cheese  |
 | ⚪ Aged Gorgonzola Cheese (1) | Gorgonzola Cheese  |
 | ⚪ Aged Gouda Cheese (1) | Waxed Gouda Cheese  |
