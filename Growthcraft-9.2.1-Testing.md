@@ -11,7 +11,7 @@
 
 ## Mixing Vat
 | Test | Slot0 | Slot1 | Slot2 | Fluid0 | Fluid1 | Activator |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- |
 | :white_check_mark: Cheddar Curds | Salt | Oranged Dye | - | Cultured Milk | Rennet | Wooden Sword | 
 
 ## Cheese Press
