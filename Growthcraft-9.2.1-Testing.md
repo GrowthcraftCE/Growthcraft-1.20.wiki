@@ -9,7 +9,7 @@
 | Test Case | Lid | Heat | Fluid0 | Slot0 |
 | :--- | --- | --- | --- | --- |
 | 🟢 Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Thistle (8) | 
-| ⚪ Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Red Mushroom (4) |
+| 🟢 Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Red Mushroom (4) |
 | ⚪ Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Brown Mushroom (4) |
 | ⚪ Rennet Fluid (1b) | Open | Magma Block | Water (1b) | Stomach (1) |
 
@@ -30,10 +30,6 @@ Copper Roasted Grain
 Deep Copper Roasted Grain
 Brown Roasted Grain
 Dark Roasted Grain
-
-
-
-
 
 ## Fruit Press
 
