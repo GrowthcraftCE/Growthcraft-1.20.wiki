@@ -14,4 +14,10 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | :white_check_mark: Cheddar Curds | Salt | Oranged Dye | - | Cultured Milk | Rennet | Wooden Sword | 
 
+## Hanging Curds
+| Test | Tool |
+| --- | --- |
+| ✅ Cheddar Cheese Curds (Drained) | No Tool |
+| ✅ Asiago Cheese Curds (Drained) | No Tool |
+
 ## Cheese Press
