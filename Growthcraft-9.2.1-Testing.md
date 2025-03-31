@@ -1,10 +1,10 @@
 
-| Icon | Meaning |
-| :--- | :--- |
-| ⚪ | ToDo |
-| 🟢 | Passed |
-| 🔴 | Failed |
-| ⚡ | In Progress |
+| Icon | Meaning | Notes |
+| :--- | :--- | :--- |
+| ⚪ | ToDo | On the testing backlog. |
+| 🟢 | Passed | Completes as expected. |
+| 🔴 | Failed | Did not complete as expected, link to bug issue. |
+| ⚡ | In Progress | Currently testing / waiting on test to complete. |
 
 ## World Gen
 | Test Case |
