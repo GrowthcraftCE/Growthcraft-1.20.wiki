@@ -30,19 +30,19 @@
 ## Crafting Recipes (2x2)
 | Test Case | 
 | :--- |
-| - |
+| ⚪ - |
 
 ## Crafting Recipes (3x3)
 | Test Case | Recipe Type | Recipe |
 | :--- | :--- | :--- |
-| Salt Block (1) | :--- |
-| Salt (9) | :--- |
-| Grain (4) | Shapeless | Wheat (4) |
+| ⚪ Salt Block (1) | Shapeless | Salt (9) |
+| ⚪ Salt (9) | Shapeless | Salt Block (1) |
+| ⚪ Grain (4) | Shapeless | Wheat (4) |
 
 ## Stonecutting Recipes
 | Test Case | 
 | :--- |
-| - |
+| ⚪ - |
 
 ## Roaster
 | Test Case | Heat Source | Roast Level | Slot0 | 
