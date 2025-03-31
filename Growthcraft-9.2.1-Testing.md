@@ -103,7 +103,7 @@ Dark Roasted Grain
 ## Cheese Waxing
 | Test Case | Cheese Block (Placed) | Wax Applied |
 | :--- | :--- | :--- |
-| ⚪ Waxed Cheddar Cheese (1) | Cheddar Cheese | Beeswax (Red) |
+| 🟢 Waxed Cheddar Cheese (1) | Cheddar Cheese | Beeswax (Red) |
 | ⚪ Waxed Gouda Chees (1) | Gouda Cheese | Beeswax |
 | ⚪ Waxed Monterey Cheese (1) | Monterey Cheese | Beeswax (Black)
 | ⚪ Waxed Provolone Cheese (1) | Provolone Cheese | Beeswax (White)
