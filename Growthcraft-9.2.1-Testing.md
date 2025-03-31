@@ -45,13 +45,13 @@
 ## Roaster
 | Test Case | Heat Source | Roast Level | Slot0 | 
 | :--- | :--- | :--- | :--- |
-| ⚪ Steak (1) | Magma Block | 1 | Raw Beef (1) |
-| ⚪ Cooked Chicken (1) | Magma Block | 1 | Raw Chicken (1) |
-| ⚪ Cooked Salmon (1) | Magma Block | 1 | Raw Salmon (1) |
-| ⚪ Cooked Porkchop  (1) | Magma Block | 1 | Raw Porkchop (1) |
-| ⚪ Cooked Cod (1) | Magma Block | 1 | Raw Cod (1) |
-| ⚪ Cooked Mutton (1) | Magma Block | 1 | Raw Mutton (1) |
-| ⚪ Cooked Rabbit (1) | Magma Block | 1 | Raw Rabbit (1) |
+| 🟢 Steak (1) | Magma Block | 1 | Raw Beef (1) |
+| 🟢 Cooked Chicken (1) | Magma Block | 1 | Raw Chicken (1) |
+| 🟢 Cooked Salmon (1) | Magma Block | 1 | Raw Salmon (1) |
+| 🟢 Cooked Porkchop  (1) | Magma Block | 1 | Raw Porkchop (1) |
+| 🟢 Cooked Cod (1) | Magma Block | 1 | Raw Cod (1) |
+| 🟢 Cooked Mutton (1) | Magma Block | 1 | Raw Mutton (1) |
+| 🟢 Cooked Rabbit (1) | Magma Block | 1 | Raw Rabbit (1) |
 | 🟢 Pale Golden Roasted Grain (1) | Magma Block | 1 | Grain (1) |
 | 🟢 Golden Roasted Grain (1) | Magma Block | 2 | Grain (1) |
 | 🟢 Amber Roasted Grain (1) | Magma Block | 3 | Grain (1) |
@@ -78,7 +78,7 @@
 ## Pancheon
 | Test Case | Fluid0 |
 | :--- | --- |
-| ⚪ Skim Milk (1b), Cream (1b) | Milk (2b) |
+| 🟢 Skim Milk (1b), Cream (1b) | Milk (2b) |
 
 ## Culture Jar
 | Test Case | Heat Source | Fluid0 | Slot0 |
